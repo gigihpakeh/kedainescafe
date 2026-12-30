@@ -1,5 +1,7 @@
 # Kedai NESCAFÉ API
 
+![Logo](https://maps.kedainescafe.com/assets/images/booth-nescafe.png)
+
 [English](README.md) | **Bahasa Indonesia**
 
 API JSON sederhana untuk mencari outlet Kedai NESCAFÉ di sekitar suatu lokasi, lengkap dengan jarak dan lama antrian. Data diambil langsung dari [maps.kedainescafe.com](https://maps.kedainescafe.com), tanpa cache.
