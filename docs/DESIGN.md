@@ -1,5 +1,7 @@
 # Design notes
 
+**English** | [Bahasa Indonesia](DESIGN.id.md)
+
 ## Goal
 
 Offer the outlet finder at `maps.kedainescafe.com` as a JSON API that anyone can deploy on the platform they prefer. No database, no cache, no bulk download.
@@ -58,3 +60,7 @@ Code lives under `src/` because Wrangler uploads every Python file beside and be
 ## Access control
 
 Private by default. Keys are compared in constant time and never logged. Requests pass the IP allowlist, then the key check, then the rate limit. Counts are kept in memory to avoid needing Redis, at the cost of being exact only with a single process.
+
+## Documentation
+
+Every document exists in English (`NAME.md`) and Indonesian (`NAME.id.md`). Change both together.

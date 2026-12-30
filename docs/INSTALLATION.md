@@ -1,5 +1,7 @@
 # Installation guide
 
+**English** | [Bahasa Indonesia](INSTALLATION.id.md)
+
 - [Create an API key](#create-an-api-key)
 - [Vercel](#vercel)
 - [VPS with Docker](#vps-with-docker)

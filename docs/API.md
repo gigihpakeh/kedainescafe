@@ -1,5 +1,7 @@
 # API reference
 
+**English** | [Bahasa Indonesia](API.id.md)
+
 All responses are JSON and carry `Cache-Control: no-store`. A running server also serves this reference interactively at `/docs`, and as OpenAPI at `/openapi.json`.
 
 ## Authentication

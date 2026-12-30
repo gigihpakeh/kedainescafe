@@ -1,5 +1,7 @@
 # Kedai NESCAFÉ API
 
+**English** | [Bahasa Indonesia](README.id.md)
+
 A small JSON API that finds Kedai NESCAFÉ outlets near a location, with distance and queue time. It reads live from [maps.kedainescafe.com](https://maps.kedainescafe.com), with no cache.
 
 > **Unofficial project.** It is not affiliated with, endorsed by or supported by Nestlé, NESCAFÉ or Kedai NESCAFÉ. All trademarks and data belong to their owners. The source site's terms of use have not been reviewed, so check them before you use this, and keep your request volume low.
