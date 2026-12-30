@@ -1,0 +1,6 @@
+line-length = 100
+extend-exclude = ["python_modules"]
+src = ["src"]
+
+[lint]
+select = ["B", "E", "F", "I", "UP"]

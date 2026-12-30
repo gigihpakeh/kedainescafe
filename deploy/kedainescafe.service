@@ -1,0 +1,15 @@
+[Unit]
+Description=Kedai NESCAFE API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/kedainescafe
+EnvironmentFile=/opt/kedainescafe/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/kedainescafe/.venv/bin/uvicorn app.main:app --app-dir src --host 127.0.0.1 --port 8000 --no-proxy-headers --no-access-log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

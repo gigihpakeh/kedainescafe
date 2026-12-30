@@ -1,0 +1,13 @@
+# Used by Cloudflare Workers (pywrangler) and Vercel.
+# Docker and VPS installs use requirements.txt instead.
+[project]
+name = "kedainescafe-api"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170,<1",
+    "httpx>=0.29,<1",
+]
+
+[dependency-groups]
+dev = ["workers-py", "workers-runtime-sdk"]

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Kedai Nescafe</title></head>
+<body>
+  <div class="map-container border-1 border-dark rounded-3" style="height:300px"></div>
+  <table class="table table-bordered font-sm table-sm">
+    <thead>
+      <tr>
+        <th width="30">No</th>
+        <th width="75">Outlet</th>
+        <th width="50">Jarak</th>
+        <th width="50">Antrian</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="bg-white" onclick="showOutletDetail(101)">
+        <td class="text-center">1</td>
+        <td>Contoh Satu</td>
+        <td class="text-center">0.35 km</td>
+        <td class="text-center">
+          -              </td>
+      </tr>
+      <tr class="bg-white" onclick="showOutletDetail(102)">
+        <td class="text-center">2</td>
+        <td>Contoh &amp; Dua</td>
+        <td class="text-center">1.2 km</td>
+        <td class="text-center">
+          1 menit </td>
+      </tr>
+      <tr class="bg-white" onclick="showOutletDetail(103)">
+        <td class="text-center">3</td>
+        <td>Contoh Tiga</td>
+        <td class="text-center">4.87 km</td>
+        <td class="text-center"><span class="badge">12 menit</span></td>
+      </tr>
+    </tbody>
+  </table>
+  <script>
+    const mapData = [{"id":101,"distance":0.34999999999999997779,"name":"contoh satu","lat":"-6.1760000","lng":"106.8290000"},{"id":102,"distance":1.19999999999999995559,"name":"Contoh & Dua","lat":"-6.1850000","lng":"106.8310000"},{"id":103,"distance":4.87000000000000010658,"name":"Contoh Tiga","lat":"0","lng":"0"}];
+    const showOutletDetail = async (id) => {
+      $("#modalOutletDetail .modal-body").html('<div class="text-center"></div>');
+    }
+  </script>
+</body>
+</html>

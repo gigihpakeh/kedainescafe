@@ -1,0 +1,10 @@
+// Cloudflare Workers configuration. See docs/INSTALLATION.md.
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "kedainescafe-api",
+  "main": "src/worker.py",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": ["python_workers"],
+  // Keeps variables set in the dashboard when you deploy again.
+  "keep_vars": true
+}

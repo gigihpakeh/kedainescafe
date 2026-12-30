@@ -1,0 +1,10 @@
+tests/
+docs/
+deploy/
+python_modules/
+.venv-workers/
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars
